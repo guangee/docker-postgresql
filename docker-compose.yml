@@ -1,6 +1,6 @@
 PostgreSQL:
   restart: always
-  image: sameersbn/postgresql:15-20230628
+  image: sameersbn/postgresql:17-20250623
   ports:
     - "5432:5432"
   environment:
@@ -17,6 +17,6 @@ PostgreSQL:
     - REPLICATION_USER=
     - REPLICATION_PASS=
     - REPLICATION_SSLMODE=
-  command: "--wal_keep_segments=32 --logging_collector=off"
+  command: "--wal_keep_size=512 --logging_collector=off"
   volumes:
     - postgresql:/var/lib/postgresql

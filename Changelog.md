@@ -1,5 +1,12 @@
 # Changelog
 
+**17-20250623**
+- postgresql: upgrade to 17
+- upgrade baseimage to ubuntu:noble (24.04)
+- replace deprecated `recovery.conf` with `standby.signal` + `primary_conninfo`
+- replace deprecated WAL parameters (`checkpoint_segments`, `wal_keep_segments`) with `max_wal_size` and `wal_keep_size`
+- use PGDG apt keyring instead of deprecated `apt-key`
+
 **9.6**
 - postgresql: upgrade to 9.6
 - upgrade baseimage to sameersbn/ubuntu:14.04.20170110
